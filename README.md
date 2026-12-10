@@ -2,6 +2,14 @@
 
 Formateur : Matthieu Falce, matthieu@falce.net
 
+## Stagiaires
+
+Feuilles d'émargement : à signer chaque demi-journée.
+
+Validation des acquis : au début de la formation. Évaluations : à la fin de la formation.
+
+**Lien participants : https://docadmin.orsys.fr/, mot de passe : ex9enuVMq**
+
 Page de la formation (horaires, ressources) : https://matthieu-falce.notion.site/Orsys-GIT-10-11-d-cembre-2026-431fd641a6368159b2a8f7b756953216
 
 Ce dossier est mis à jour pendant les deux jours : ce que je tape en cours arrive dans `tape_en_cours/`, les corrections à la fin de la formation.
